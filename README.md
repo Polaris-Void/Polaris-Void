@@ -2,7 +2,7 @@
 
 # ✦ Polaris-Void
 
-**Lightweight, native, zero-dependency Windows utilities • Sysadmin automation • Privacy-first tools**
+**Zero-dependency Windows utilities • Single-file offline web apps • Privacy-first tools**
 
 <p>
   <a href="https://github.com/Polaris-Void?tab=repositories">
@@ -11,94 +11,112 @@
   <a href="https://github.com/Polaris-Void?tab=followers">
     <img src="https://img.shields.io/github/followers/Polaris-Void?style=flat-square&color=79c0ff&labelColor=0d1117" alt="Followers" />
   </a>
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D4?style=flat-square&logo=windows11&logoColor=white&labelColor=0d1117" alt="Windows 10/11" />
+  <img src="https://img.shields.io/badge/Dependencies-Zero%20%2F%20Native-8b949e?style=flat-square&labelColor=0d1117" alt="Zero Dependencies" />
   <img src="https://img.shields.io/badge/Telemetry-Zero-2ea043?style=flat-square&labelColor=0d1117" alt="Zero Telemetry" />
-  <img src="https://img.shields.io/badge/Dependencies-Native%20First-8b949e?style=flat-square&labelColor=0d1117" alt="Native First" />
+  <img src="https://img.shields.io/badge/UI-EN%20%2F%20FA%20Ready-d29922?style=flat-square&labelColor=0d1117" alt="Bilingual EN / FA" />
+</p>
+
+<p>
+  <a href="#about">About</a> ·
+  <a href="#flagship-projects">Flagships</a> ·
+  <a href="#interactive-web-apps">Web Apps</a> ·
+  <a href="#native-windows-utilities">Windows Utilities</a> ·
+  <a href="#tech-stack">Tech Stack</a> ·
+  <a href="#github-overview">Overview</a>
 </p>
 
 </div>
 
 ---
 
-### About
+## About
 
-Welcome to **Polaris-Void** — a focused collection of open-source utilities built around practical system administration, Windows optimization, reliable backup workflows, and privacy-respecting browser tooling.
+Welcome to **Polaris-Void** — an open-source workspace dedicated to **practical, bloat-free software** that works reliably out of the box.
 
-Every tool here follows a simple philosophy: **solve real problems cleanly using native OS capabilities, avoid unnecessary bloat, and never ship hidden telemetry.**
+The ecosystem spans three focused tracks: **native Windows system administration utilities**, **privacy-first browser tooling**, and **standalone, single-file HTML5 web apps and simulators** — many featuring built-in **English / Persian (EN/FA)** bilingual support.
 
----
+### Guiding Principles
 
-### Core Principles
-
-- **Native & Zero-Dependency** — Built directly on proven Windows primitives (`DISM`, `PnPUtil`, `Robocopy`, Registry, `Batch`, `PowerShell`) wherever possible.
-- **Privacy & Zero Telemetry** — Offline-first design with no background tracking, analytics, or external data collection.
-- **Safe & Predictable** — Emphasis on collision protection, self-elevation where needed, dynamic path resolution, and clear reporting.
-- **Unified Experience** — Individual CLI scripts stay portable and standalone, while **[Polaris-Kit-Pro](https://github.com/Polaris-Void/Polaris-Kit-Pro)** brings the toolkit together under one modern GUI.
+- **Zero-Dependency & Native First** — Relies directly on OS primitives (`DISM`, `PnPUtil`, `Robocopy`, Registry, `Batch`, `PowerShell`) or pure browser standards instead of heavy frameworks.
+- **Single-File & Offline-Ready** — Designed to be portable, self-contained, and functional without an internet connection or complex setup.
+- **Privacy & Zero Telemetry** — No tracking, no analytics, and no silent background requests.
+- **Accessible & Bilingual** — Thoughtful UX with clean reporting and right-to-left Persian support across key projects.
 
 ---
 
-### Flagship Projects
+## Flagship Projects
 
-| Project | Stack | Highlights |
+| Project | Stack | What It's For |
 | :--- | :---: | :--- |
-| **[Polaris-Kit-Pro](https://github.com/Polaris-Void/Polaris-Kit-Pro)** | `Python` | Unified, single-executable Windows administration hub and modern GUI integrating Polaris-Void's native system, backup, network, and auditing tools. |
-| **[Rastyar](https://github.com/Polaris-Void/Rastyar)** | `JavaScript` | Chrome & Firefox extension that right-aligns Persian text paragraph by paragraph across the web (including right-anchored Google Search), bundled with **15 offline Persian fonts** and **zero telemetry**. |
+| **[Polaris-Kit-Pro](https://github.com/Polaris-Void/Polaris-Kit-Pro)** | `Python` | **All-in-one Windows admin suite** — A unified, single-executable desktop hub with a modern GUI that brings together Polaris-Void's native system, backup, network, and auditing tools in one place. |
+| **[Rastyar](https://github.com/Polaris-Void/Rastyar)** | `JavaScript` | **Persian reading comfort across the web** — A Chrome & Firefox extension that right-aligns Persian text paragraph by paragraph on every website (including right-anchored Google Search), bundled with **15 offline Persian fonts** and **zero telemetry**. |
 
 ---
 
-### Native Windows Utilities
+## Interactive Web Apps
 
-#### Backup & Recovery
-| Utility | Stack | Description |
+*Standalone, zero-dependency, single-file HTML5 projects — ready to run offline straight in the browser.*
+
+| Project | Stack | What It's For |
 | :--- | :---: | :--- |
-| **[Win-Drv-Backup](https://github.com/Polaris-Void/Win-Drv-Backup)** | `Batch` | Zero-dependency utility to back up and restore OEM drivers natively using `DISM` and `PnPUtil`. |
-| **[Win-User-Backup](https://github.com/Polaris-Void/Win-User-Backup)** | `Batch` | Automated user shell folder backup using dynamic registry path resolution and optimized `Robocopy`. |
-
-#### System Tweaks & Protection
-| Utility | Stack | Description |
-| :--- | :---: | :--- |
-| **[Explorer-Settings-Tweaker](https://github.com/Polaris-Void/Explorer-Settings-Tweaker)** | `Batch` | Self-elevating script to optimize File Explorer settings for privacy and power users via native registry tweaks. |
-| **[USB-Immunizer-Customizer](https://github.com/Polaris-Void/USB-Immunizer-Customizer)** | `Batch` | Immunizes USB flash drives against auto-created junk folders and supports custom drive branding/icons. |
-| **[System-Hide](https://github.com/Polaris-Void/System-Hide)** | `Batch` | Zero-dependency interactive utility to hide and unhide files/folders using native System + Hidden (`+s +h` / `-s -h`) attributes. |
-
-#### Network, Files & Reporting
-| Utility | Stack | Description |
-| :--- | :---: | :--- |
-| **[Reset-DNS-Proxy](https://github.com/Polaris-Void/Reset-DNS-Proxy)** | `Batch` | Resets DNS to automatic (DHCP), disables system proxies, and flushes DNS cache to recover connectivity. |
-| **[Directory-Tree-Exporter](https://github.com/Polaris-Void/Directory-Tree-Exporter)** | `Batch` / `PowerShell` | Generates and exports recursive visual directory tree reports in clean UTF-8 encoding. |
-| **[Image-Video-Renamer](https://github.com/Polaris-Void/Image-Video-Renamer)** | `Batch` | Recursively bulk-renames 50+ image formats to `.jpg` and 40+ video formats to `.mp4` with collision protection. |
-
-> Explore all **21 public repositories** in the [Repositories tab →](https://github.com/Polaris-Void?tab=repositories)
+| **[CyberDeck](https://github.com/Polaris-Void/CyberDeck)** | `HTML5` | **Browser-based hacker desktop simulator (v5)** — Features 8 built-in apps, per-country war AI, Windows-style window snapping, and 8 languages (`EN` default · `FA` switch). Zero dependencies & GitHub Pages ready. |
+| **[JahanNama](https://github.com/Polaris-Void/JahanNama)** | `HTML5` | **Interactive offline world globe** — Explore **242 countries**, all **31 provinces of Iran**, and a live day/night terminator inside a single HTML file with a fully bilingual `EN/FA` interface. |
+| **[Ant-Colony-Simulator](https://github.com/Polaris-Void/Ant-Colony-Simulator)** | `HTML5` | **Lightweight ant colony simulation** — An interactive, single-file HTML5 sandbox simulator featuring a clean bilingual (`Persian / English`) interface and zero external dependencies. |
 
 ---
 
-### Tech Stack & Windows Internals
+## Native Windows Utilities
+
+*Portable, zero-dependency command-line scripts built for everyday Windows 10/11 administration, backups, hardening, and file management.*
+
+| Utility | Category | Stack | What It's For |
+| :--- | :---: | :---: | :--- |
+| **[Win-Drv-Backup](https://github.com/Polaris-Void/Win-Drv-Backup)** | Backup | `Batch` | **Back up & restore OEM drivers** before or after a clean Windows reinstall using native `DISM` and `PnPUtil`. |
+| **[Win-User-Backup](https://github.com/Polaris-Void/Win-User-Backup)** | Backup | `Batch` | **Back up user shell folders** (Desktop, Documents, etc.) automatically with dynamic registry path detection and optimized `Robocopy`. |
+| **[Explorer-Settings-Tweaker](https://github.com/Polaris-Void/Explorer-Settings-Tweaker)** | Tweaks | `Batch` | **Optimize File Explorer** for privacy and power-user workflows via safe, self-elevating native registry tweaks. |
+| **[USB-Immunizer-Customizer](https://github.com/Polaris-Void/USB-Immunizer-Customizer)** | Protection | `Batch` | **Protect & brand USB flash drives** by blocking auto-created junk folders and applying custom drive icons. |
+| **[System-Hide](https://github.com/Polaris-Void/System-Hide)** | Files | `Batch` | **Hide or reveal sensitive files/folders** interactively using native Windows System + Hidden (`+s +h` / `-s -h`) attributes. |
+| **[Reset-DNS-Proxy](https://github.com/Polaris-Void/Reset-DNS-Proxy)** | Network | `Batch` | **Fix broken network connectivity** quickly by resetting DNS to DHCP, disabling system proxies, and flushing the DNS cache. |
+| **[Directory-Tree-Exporter](https://github.com/Polaris-Void/Directory-Tree-Exporter)** | Reporting | `Batch` / `PowerShell` | **Document folder structures** by generating and exporting clean, recursive visual directory trees in UTF-8. |
+| **[Image-Video-Renamer](https://github.com/Polaris-Void/Image-Video-Renamer)** | Media | `Batch` | **Standardize messy media archives** by recursively renaming 50+ image formats to `.jpg` and 40+ video formats to `.mp4` with collision protection. |
+
+<!-- TODO: Once the remaining 7 public repositories are listed from the full audit, add them into the appropriate sections above. -->
+
+<div align="center">
+  <sub>Showing <strong>13 featured repositories</strong> above • <a href="https://github.com/Polaris-Void?tab=repositories">Browse all 21 public repositories →</a></sub>
+</div>
+
+---
+
+## Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/Windows%20Batch-4D4D4D?style=flat-square&logo=windows-terminal&logoColor=white" alt="Windows Batch" />
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/Browser%20Extensions-Chrome%20%7C%20Firefox-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="Chrome and Firefox Extensions" />
+  <img src="https://img.shields.io/badge/Extensions-Chrome%20%7C%20Firefox-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="Chrome & Firefox Extensions" />
 </p>
 
-**Windows Native Tooling:** `DISM` · `PnPUtil` · `Robocopy` · `Windows Registry` · `DHCP / DNS / Proxy Stack` · `NTFS File Attributes`
+**Native Systems & Standards:** `DISM` · `PnPUtil` · `Robocopy` · `Windows Registry` · `DHCP / DNS / Proxy Stack` · `NTFS Attributes` · `GitHub Pages` · `RTL / Bilingual UI`
 
 ---
 
-### GitHub Snapshot
+## GitHub Overview
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Polaris-Void&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&text_color=c9d1d4&include_all_commits=true" alt="Polaris-Void GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Polaris-Void&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d4" alt="Polaris-Void Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Polaris-Void&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d4" alt="Polaris-Void Top Languages" />
 </div>
 
 ---
 
-### Security & Authorized Use
-
-All utilities in this profile are provided strictly for **administrative, educational, research, and authorized use** on systems you own or have explicit permission to manage. Please review each repository's license, `README.md`, and security notices prior to execution.
-
 <div align="center">
-  <sub>Built with precision under <strong>Polaris-Void</strong> • Open-source, minimal, and free of noise.</sub>
+  <sub>
+    Use utilities responsibly and review each repository's README and license before running on production systems.<br/>
+    <a href="https://github.com/Polaris-Void?tab=repositories">All Repositories</a> ·
+    <a href="https://github.com/Polaris-Void/Polaris-Kit-Pro">Polaris-Kit-Pro</a> ·
+    <a href="https://github.com/Polaris-Void/Polaris-Void">Profile Source</a>
+  </sub>
 </div>
