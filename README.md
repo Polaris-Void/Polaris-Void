@@ -2,226 +2,136 @@
 
 # ✦ Polaris-Void
 
-**Building native Windows tools and offline-first web experiences — engineered in English and Persian.**
+**Native Windows tools and offline-first web experiences — engineered in English and Persian.**
 
-<p>
-  <a href="https://github.com/Polaris-Void?tab=repositories">
-    <img src="https://img.shields.io/badge/Original%20Projects-20-58a6ff?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="20 Original Projects" />
-  </a>
-  <img src="https://img.shields.io/badge/Forks-0-3fb950?style=flat-square&labelColor=0d1117" alt="Zero Forks" />
-  <img src="https://img.shields.io/badge/v5%20Releases-5%20Checksummed-a371f7?style=flat-square&labelColor=0d1117" alt="5 Checksummed v5 Releases" />
-  <a href="https://polaris-void.github.io/JahanNama/">
-    <img src="https://img.shields.io/badge/Live%20Demos-3-2ea043?style=flat-square&logo=githubpages&logoColor=white&labelColor=0d1117" alt="3 Live GitHub Pages Demos" />
-  </a>
-  <img src="https://img.shields.io/badge/Docs-EN%20%7C%20FA-d29922?style=flat-square&labelColor=0d1117" alt="Bilingual EN and FA Docs" />
-  <img src="https://img.shields.io/badge/License-Apache--2.0-8b949e?style=flat-square&labelColor=0d1117" alt="Apache-2.0 Licensed" />
-</p>
+Single-file apps that run forever from a double-click · batch utilities built on
+OS primitives (`attrib`, `pnputil`, `robocopy`, the registry) · zero telemetry,
+everywhere, by design.
 
-<p>
-  <a href="#about">About</a> ·
-  <a href="#flagship-projects">Flagships</a> ·
-  <a href="#interactive-web-apps">Web Apps</a> ·
-  <a href="#windows-utility-toolkit">Windows Toolkit</a> ·
-  <a href="#tech-stack">Tech Stack</a> ·
-  <a href="#github-overview">Overview</a>
-</p>
+[![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#-فارسی)
+[![no telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#flagship-projects)
+
+[Flagships](#flagship-projects) · [Windows utilities](#windows-utilities) · [فارسی](#-فارسی)
 
 </div>
 
 ---
 
-## About
+## Flagship projects
 
-Welcome to **Polaris-Void** — a solo open-source portfolio focused on **lean, self-contained, practical software** built without unnecessary frameworks or hidden bloat.
+Most of these are **one HTML file**: no build, no server, no account — open the
+live demo, or download the file and keep it forever. English ⇄ فارسی and
+night ⇄ day are first-class in every one.
 
-Every project here belongs to one of three tracks:
-1. **Desktop & Browser Engineering** — A unified Python administration hub and a dual-browser Persian typography extension.
-2. **Single-File Interactive Web Apps** — Offline-ready simulators, atlases, and games living inside a single `index.html`.
-3. **Native Windows Administration** — Portable Batch, PowerShell, and Registry utilities built directly on OS primitives.
+<table width="100%">
+<thead><tr><th align="left">Project</th><th align="left">What it is</th><th align="left">Play / get it</th></tr></thead>
+<tbody>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/BaziGah">BaziGah</a></strong> · بازی‌گاه</td><td align="left">27 bilingual math games & interactive labs in one offline HTML file</td><td align="left"><a href="https://polaris-void.github.io/BaziGah/">▶ Live</a></td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Periodic-Table">Periodic-Table</a></strong> · جدول تناوبی</td><td align="left">All 118 elements, Bohr models, a 0–6000 K phase simulator — one offline file</td><td align="left"><a href="https://polaris-void.github.io/Periodic-Table/">▶ Live</a></td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/JahanNama">JahanNama</a></strong> · جهان‌نما</td><td align="left">Interactive offline globe: 242 countries, Iran’s 31 provinces, live day/night terminator</td><td align="left"><a href="https://polaris-void.github.io/JahanNama/">▶ Live</a></td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Polaris-Rubik">Polaris-Rubik</a></strong> · مکعب روبیک</td><td align="left">Full 3D Rubik’s Cube 2×2…7×7 with honest timer and auto-solve, one offline file</td><td align="left"><a href="https://polaris-void.github.io/Polaris-Rubik/">▶ Live</a></td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Polaris-Mench">Polaris-Mench</a></strong> · منچ سه‌بعدی</td><td align="left">Complete 3D Ludo: 8 match modes, AI levels, team play, autosave — one offline file</td><td align="left"><a href="https://polaris-void.github.io/Polaris-Mench/">▶ Live</a></td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Umbra-Ascendant">Umbra-Ascendant</a></strong> · سایهٔ صعودی</td><td align="left">Cinematic black-hole odyssey: GPU ray-traced Schwarzschild geodesics, a Solar System to devour</td><td align="left"><a href="https://polaris-void.github.io/Umbra-Ascendant/">▶ Live</a></td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Morchestan">Morchestan</a></strong> · مورچستان</td><td align="left">Ant-colony war game: pheromone trails, castes, breeding, 2–4 colony wars — one offline file</td><td align="left"><a href="https://polaris-void.github.io/Morchestan/">▶ Live</a></td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/CyberDeck">CyberDeck</a></strong> · سایبردک</td><td align="left">Single-file hacker desktop simulator: 8 apps, war-room AI, 8 languages</td><td align="left"><a href="https://polaris-void.github.io/CyberDeck/">▶ Live</a></td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Rastyar">Rastyar</a></strong> · راستیار</td><td align="left">Chrome + Firefox extension right-aligning Persian text on every website, 15 offline fonts</td><td align="left"><a href="https://github.com/Polaris-Void/Rastyar">Repo</a></td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Polaris-Kit-Pro">Polaris-Kit-Pro</a></strong> · کیت پرو</td><td align="left">Unified single-executable Windows administration hub for the native toolkit below</td><td align="left"><a href="https://github.com/Polaris-Void/Polaris-Kit-Pro">Repo</a></td></tr>
+</tbody></table>
 
-> **Core Philosophy:** **Native first** (`DISM`, `PnPUtil`, `Robocopy`, `attrib`, Registry, pure Web APIs) · **Offline & portable** · **Privacy-conscious** (zero telemetry by design) · **Bilingual `EN / FA`** interfaces and documentation.
+## Windows utilities
 
----
+Portable batch tools on native Windows primitives — read the script, double-click,
+done. Each repo documents exactly what it changes and how to undo it, in English
+and Persian.
 
-## Flagship Projects
+<table width="100%">
+<thead><tr><th align="left">Utility</th><th align="left">What it does</th></tr></thead>
+<tbody>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/System-Hide">System-Hide</a></strong></td><td align="left">Hide/unhide files with System+Hidden attributes, menu + drag & drop</td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Explorer-Settings-Tweaker">Explorer-Settings-Tweaker</a></strong></td><td align="left">Eight power-user Explorer settings in one double-click</td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/USB-Immunizer-Customizer">USB-Immunizer-Customizer</a></strong></td><td align="left">Block junk folders on USB drives; custom icon & label</td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Unpack-Subfolders">Unpack-Subfolders</a></strong></td><td align="left">Flatten a folder tree, collision-safe</td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Win-Display-Drv-Backup">Win-Display-Drv-Backup</a></strong></td><td align="left">Back up / restore GPU drivers via PnPUtil</td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Win-Drv-Backup">Win-Drv-Backup</a></strong></td><td align="left">Back up / restore OEM drivers via DISM + PnPUtil</td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Win-User-Backup">Win-User-Backup</a></strong></td><td align="left">User shell-folder backup via registry paths + Robocopy</td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Reset-DNS-Proxy">Reset-DNS-Proxy</a></strong></td><td align="left">Reset DNS to DHCP, disable proxies, flush cache</td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Windows-No-Internet-Fix">Windows-No-Internet-Fix</a></strong></td><td align="left">Fix false “No Internet” alerts (NCSI probing)</td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle">Win-Spotlight-Icon-Toggle</a></strong></td><td align="left">Remove the Spotlight desktop icon, keep the wallpapers</td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Directory-Tree-Exporter">Directory-Tree-Exporter</a></strong></td><td align="left">Recursive visual directory-tree reports in UTF-8</td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Directory-SHA256-Tree-Exporter">Directory-SHA256-Tree-Exporter</a></strong></td><td align="left">Directory trees with metadata + SHA-256 hashes</td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Media-Extension-Standardizer">Media-Extension-Standardizer</a></strong></td><td align="left">Standardize 50+ image → .jpg and 40+ video → .mp4, collision-safe</td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Matrix-Console-Simulator">Matrix-Console-Simulator</a></strong></td><td align="left">13-line green-screen hacker console toy</td></tr>
+</tbody></table>
 
-### 1. [Rastyar](https://github.com/Polaris-Void/Rastyar) `راستیار` — *Right-Aligned Persian Reading Companion*
+## Philosophy
 
-<div align="center">
-  <a href="https://github.com/Polaris-Void/Rastyar">
-    <img src="https://raw.githubusercontent.com/Polaris-Void/Rastyar/main/preview.png" alt="Rastyar Banner" width="100%" />
-  </a>
-</div>
-
-<br/>
-
-A dual-browser (**Chrome MV3 + Firefox MV3**) extension that solves Persian readability on LTR websites using an **alignment-only model** — right-aligning Persian text paragraph by paragraph without breaking page layouts or flipping UI direction.
-
-- **Engine:** ~4,500 lines of framework-free JS/CSS/HTML per variant · `MutationObserver` with `requestAnimationFrame` budgeting · `IntersectionObserver` parking · per-ShadowRoot traversal · `@media print` re-assertion
-- **Smart Coverage:** Right-anchored Google Search (query + result language voting), browser-translation bridge, iframes, editable inputs, and recordable shortcut (`Alt+R` default)
-- **Typography & Privacy:** **15 bundled offline Persian font families** (30 `.woff2` SIL OFL) + Noto Nastaliq Urdu · minimal permissions · Firefox explicit `data_collection_permissions: ["none"]` · zero telemetry
-
-<p>
-  <a href="https://github.com/Polaris-Void/Rastyar">
-    <img src="https://img.shields.io/badge/Source-GitHub-30363d?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="Rastyar Source" />
-  </a>
-  <a href="https://github.com/Polaris-Void/Rastyar/releases">
-    <img src="https://img.shields.io/badge/Release-v5%20Chrome%20%2B%20Firefox%20Zips-58a6ff?style=flat-square&labelColor=0d1117" alt="Rastyar v5 Release" />
-  </a>
-  <img src="https://img.shields.io/badge/Privacy-Zero%20Data%20Collection-2ea043?style=flat-square&labelColor=0d1117" alt="Zero Data Collection" />
-</p>
-
----
-
-### 2. [Polaris-Kit-Pro](https://github.com/Polaris-Void/Polaris-Kit-Pro) — *Unified Windows Administration Hub*
-
-The architectural centerpiece of the Windows toolchain: a **1,767-line Python / CustomTkinter** desktop application packaged via PyInstaller into a single UAC-elevated executable (`Polaris-Kit-Pro.exe`, ~20.4 MB) that unifies **11 standalone Polaris-Void system utilities** inside one modern dark GUI.
-
-- **Embedded Payloads:** Base64-bundled native `.bat` / `.reg` / `.ico` modules staged on demand into `%TEMP%` with automatic path patching
-- **Desktop Craft:** Real-time stdout/stderr streaming (`CREATE_NO_WINDOW`), clean child-process-tree termination, backup vault inspectors, embedded `Vazirmatn` fonts with `arabic-reshaper` + `python-bidi` RTL shaping
-- **Built-in Docs:** Hand-rolled Markdown renderer displaying bilingual `EN / FA` documentation for all bundled modules right inside the app
-
-<p>
-  <a href="https://github.com/Polaris-Void/Polaris-Kit-Pro">
-    <img src="https://img.shields.io/badge/Source-GitHub-30363d?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="Polaris-Kit-Pro Source" />
-  </a>
-  <a href="https://github.com/Polaris-Void/Polaris-Kit-Pro/releases">
-    <img src="https://img.shields.io/badge/Download-v5%20EXE%20(20.4%20MB)-58a6ff?style=flat-square&labelColor=0d1117" alt="Polaris-Kit-Pro v5 EXE" />
-  </a>
-  <img src="https://img.shields.io/badge/Stack-Python%20%7C%20CustomTkinter-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=0d1117" alt="Python CustomTkinter" />
-</p>
+- **Native first** — `DISM`, `PnPUtil`, `Robocopy`, `attrib`, the registry, pure Web APIs; frameworks only when they earn it
+- **Offline & portable** — if it needs a server to stay alive, it is not finished
+- **Privacy by construction** — zero telemetry, zero accounts, records stay on your device
+- **Bilingual EN / FA** — interfaces, documentation and search, with native RTL
 
 ---
 
-## Interactive Web Apps
+<div dir="rtl">
 
-*Four standalone single-file HTML5 projects — three running completely offline with live GitHub Pages demos.*
+## ✦ فارسی
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://polaris-void.github.io/JahanNama/">
-        <img src="https://raw.githubusercontent.com/Polaris-Void/JahanNama/main/preview.png" alt="JahanNama Offline World Globe" width="100%" />
-      </a>
-      <h3 align="center"><a href="https://github.com/Polaris-Void/JahanNama">JahanNama</a> · <code>جهان‌نما</code></h3>
-      <p align="center">
-        <strong>Interactive offline world atlas in a single HTML file</strong> (3,113 lines · zero network requests). Hand-rolled orthographic Canvas 2D projection featuring <strong>242 countries</strong> (12,870 vertices), all <strong>31 provinces of Iran</strong>, Admin-1 outlines for 77 countries, a real solar-physics day/night terminator (±12h dial), choropleth density view, and forgiving bilingual <code>EN / FA</code> search.
-      </p>
-      <p align="center">
-        <a href="https://polaris-void.github.io/JahanNama/"><img src="https://img.shields.io/badge/Live%20Demo-Launch-2ea043?style=flat-square&logo=githubpages&logoColor=white&labelColor=0d1117" alt="JahanNama Live Demo" /></a>
-        <a href="https://github.com/Polaris-Void/JahanNama/releases"><img src="https://img.shields.io/badge/v5-1.4%20MB%20HTML-58a6ff?style=flat-square&labelColor=0d1117" alt="JahanNama v5" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://polaris-void.github.io/CyberDeck/">
-        <img src="https://raw.githubusercontent.com/Polaris-Void/CyberDeck/main/preview.png" alt="CyberDeck v5 Hacker Desktop Simulator" width="100%" />
-      </a>
-      <h3 align="center"><a href="https://github.com/Polaris-Void/CyberDeck">CyberDeck v5</a></h3>
-      <p align="center">
-        <strong>Browser-based hacker desktop environment simulator</strong> (5,100 lines · zero dependencies). Ships <strong>8 built-in apps</strong> (<code>terminal</code>, <code>netmon</code>, <code>netmap</code>, <code>files</code>, <code>crypto</code>, <code>sysmon</code>, <code>radar</code>, <code>war</code>), Windows-style edge/corner snapping, a <code>localStorage</code> virtual file system, WebCrypto lab, WebAudio FX, per-country war AI, and <strong>8 languages</strong> (<code>EN</code> default · <code>FA</code> RTL switch).
-      </p>
-      <p align="center">
-        <a href="https://polaris-void.github.io/CyberDeck/"><img src="https://img.shields.io/badge/Live%20Demo-Launch-2ea043?style=flat-square&logo=githubpages&logoColor=white&labelColor=0d1117" alt="CyberDeck Live Demo" /></a>
-        <a href="https://github.com/Polaris-Void/CyberDeck/releases"><img src="https://img.shields.io/badge/v5-370%20KB%20HTML-58a6ff?style=flat-square&labelColor=0d1117" alt="CyberDeck v5" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
+**ابزارهای بومی ویندوز و تجربه‌های وبِ آفلاین‌محور — مهندسی‌شده به فارسی و انگلیسی.**
 
-| Project | Stack | What It's For | Links |
-| :--- | :---: | :--- | :---: |
-| **[Ant-Colony-Simulator](https://github.com/Polaris-Void/Ant-Colony-Simulator)** | `HTML5` `Canvas` | **Swarm-intelligence sandbox** (2,326 lines · zero network requests) — Pheromone outbound/return trails, 3 ant castes, 6 scenarios, 8 terrains × 12 themes, synthesized WebAudio, and bilingual `FA / EN` UI. | [Live Demo](https://polaris-void.github.io/Ant-Colony-Simulator/) · [v5 HTML](https://github.com/Polaris-Void/Ant-Colony-Simulator/releases) |
-| **[MMM](https://github.com/Polaris-Void/MMM)** · `شاهرنگ` | `HTML5` `three.js` | **ShahRang · 3D Ludo** (1,192 lines · newest project) — Persian luxury edition 4-player 3D Ludo with AI bots and bilingual `EN / FA` event log. Uses `three.js r160` & Google Fonts via CDN *(documentation & license in progress)*. | [Source](https://github.com/Polaris-Void/MMM) |
+برنامه‌های تک‌فایلی که با یک دابل‌کلیک تا همیشه اجرا می‌شوند، ابزارهای بچ روی
+امکانات بومی سیستم‌عامل، و بدون داده‌برداری در همه‌جا، از اساس طراحی.
 
----
+### پروژه‌های پرچم‌دار
 
-## Windows Utility Toolkit
+بیشترشان **یک فایل HTML** هستند: بدون بیلد، بدون سرور، بدون حساب — نسخهٔ زنده
+را باز کنید یا فایل را دانلود کنید و برای همیشه نگه دارید. فارسی ⇄ English و
+شب ⇄ روز در همه‌شان شهروند درجه‌یک است.
 
-*All 14 standalone Windows utilities — portable, transparent, OS-native, and free of third-party bloat.*
+<table dir="rtl" width="100%">
+<thead><tr><th align="right">پروژه</th><th align="right">چیست</th><th align="right">اجرا / دریافت</th></tr></thead>
+<tbody>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/BaziGah">بازی‌گاه</a></strong> · BaziGah</td><td align="right">۲۷ بازی و آزمایشگاه تعاملی ریاضی در یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/BaziGah/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Periodic-Table">جدول تناوبی</a></strong> · Periodic-Table</td><td align="right">هر ۱۱۸ عنصر، مدل بور و شبیه‌ساز فاز ۰ تا ۶۰۰۰ کلوین — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Periodic-Table/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/JahanNama">جهان‌نما</a></strong> · JahanNama</td><td align="right">کرهٔ تعاملی آفلاین: ۲۴۲ کشور، ۳۱ استان ایران و مرز زندهٔ روز و شب</td><td align="right"><a href="https://polaris-void.github.io/JahanNama/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Rubik">مکعب روبیک</a></strong> · Polaris-Rubik</td><td align="right">مکعب روبیک سه‌بعدی کامل ۲×۲ تا ۷×۷ با تایمر و حل خودکار — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Rubik/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Mench">منچ سه‌بعدی</a></strong> · Polaris-Mench</td><td align="right">منچ سه‌بعدی کامل: ۸ حالت بازی، سطح‌های هوش مصنوعی، بازی تیمی و ذخیرهٔ خودکار</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Mench/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Umbra-Ascendant">سایهٔ صعودی</a></strong> · Umbra-Ascendant</td><td align="right">اودیسهٔ سینمایی سیاه‌چاله: ژئودزیک شوارتزشیلد با رهگیری پرتو روی GPU</td><td align="right"><a href="https://polaris-void.github.io/Umbra-Ascendant/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Morchestan">مورچستان</a></strong> · Morchestan</td><td align="right">بازی جنگ کلونی مورچه‌ها: رد فرومون، کاست‌ها، پرورش و جنگ ۲ تا ۴ کلونی</td><td align="right"><a href="https://polaris-void.github.io/Morchestan/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/CyberDeck">سایبردک</a></strong> · CyberDeck</td><td align="right">شبیه‌ساز دسکتاپ هکری تک‌فایلی: ۸ برنامه، هوش اتاق جنگ، ۸ زبان</td><td align="right"><a href="https://polaris-void.github.io/CyberDeck/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Rastyar">راستیار</a></strong> · Rastyar</td><td align="right">افزونهٔ کروم و فایرفاکس برای راست‌چین‌کردن متن فارسی در همهٔ سایت‌ها، ۱۵ فونت آفلاین</td><td align="right"><a href="https://github.com/Polaris-Void/Rastyar">ریپو</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Kit-Pro">کیت پرو</a></strong> · Polaris-Kit-Pro</td><td align="right">مرکز یکپارچهٔ مدیریت ویندوز در یک فایل اجرایی برای ابزارهای بومی زیر</td><td align="right"><a href="https://github.com/Polaris-Void/Polaris-Kit-Pro">ریپو</a></td></tr>
+</tbody></table>
 
-### Backup & Driver Management
-| Repository | Stack | What It's For |
-| :--- | :---: | :--- |
-| **[Win-User-Backup](https://github.com/Polaris-Void/Win-User-Backup)** | `Batch` `Registry` | Automated backup & restore for the 6 user shell folders using **dynamic registry GUID resolution** and optimized `Robocopy` (not hardcoded `%USERPROFILE%`). |
-| **[Win-Drv-Backup](https://github.com/Polaris-Void/Win-Drv-Backup)** | `Batch` `DISM` | Zero-dependency backup & restore of third-party OEM drivers using native `DISM /Export-Driver` and recursive `PnPUtil`. |
-| **[Win-Display-Drv-Backup](https://github.com/Polaris-Void/Win-Display-Drv-Backup)** | `Batch` `PowerShell` | One-click **GPU driver** backup & restore filtered strictly to the Display class GUID (`NVIDIA / AMD / Intel`) via `Get-WindowsDriver` + `PnPUtil`. |
+### ابزارهای ویندوز
 
-### Privacy, System & Drive Protection
-| Repository | Stack | What It's For |
-| :--- | :---: | :--- |
-| **[System-Hide](https://github.com/Polaris-Void/System-Hide)** | `Batch` *(783-line TUI)* | Full interactive console attribute manager (`+s +h` / `-s -h`) with hand-drawn ASCII UI, drag-and-drop safe arg stashing, and range multi-select (`1 3-5`) — zero PowerShell. |
-| **[Explorer-Settings-Tweaker](https://github.com/Polaris-Void/Explorer-Settings-Tweaker)** | `Batch` `Registry` | Self-elevating File Explorer preset applying 8 documented `HKCU` tweaks for privacy & power users (disables Recent/Frequent/Cloud noise, shows extensions & hidden files). |
-| **[Win-Spotlight-Icon-Toggle](https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle)** | `Registry (.reg)` | Safe, reversible per-user toggle to hide or restore Windows Spotlight's *"Learn about this picture"* desktop icon while keeping rotating wallpapers active. |
-| **[USB-Immunizer-Customizer](https://github.com/Polaris-Void/USB-Immunizer-Customizer)** | `Batch` `.ico` | Blocks auto-created junk folders on USB flash drives via `+h +s` decoy folders and brands the drive with a custom icon and `autorun.inf` label. |
+ابزارهای بچ قابل‌حمل روی امکانات بومی ویندوز — اسکریپت را بخوانید، دابل‌کلیک
+کنید، تمام. هر ریپو دقیقاً می‌گوید چه چیزی را تغییر می‌دهد و چطور برگردانده
+می‌شود، به فارسی و انگلیسی.
 
-### Network & Troubleshooting
-| Repository | Stack | What It's For |
-| :--- | :---: | :--- |
-| **[Reset-DNS-Proxy](https://github.com/Polaris-Void/Reset-DNS-Proxy)** | `Batch` `PowerShell` | One-shot connectivity recovery: resets DNS to automatic (DHCP) across all adapters, disables user/system proxies, and flushes the DNS cache. |
-| **[Windows-No-Internet-Fix](https://github.com/Polaris-Void/Windows-No-Internet-Fix)** | `Batch` `Registry` | Fixes false *"No Internet Access"* tray warnings by restarting `NlaSvc` in one click and toggling Windows NCSI active internet probing (`EnableActiveProbing`). |
+<table dir="rtl" width="100%">
+<thead><tr><th align="right">ابزار</th><th align="right">چه کار می‌کند</th></tr></thead>
+<tbody>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/System-Hide">System-Hide</a></strong></td><td align="right">مخفی/آشکارکردن فایل با ویژگی System+Hidden، منو و کشیدن‌ورهاکردن</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Explorer-Settings-Tweaker">Explorer-Settings-Tweaker</a></strong></td><td align="right">هشت تنظیم حرفه‌ای اکسپلورر با یک دابل‌کلیک</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/USB-Immunizer-Customizer">USB-Immunizer-Customizer</a></strong></td><td align="right">جلوگیری از پوشه‌های اضافی روی فلش؛ آیکن و برچسب سفارشی</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Unpack-Subfolders">Unpack-Subfolders</a></strong></td><td align="right">تخت‌کردن درخت پوشه، امن در برابر برخورد نام</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Win-Display-Drv-Backup">Win-Display-Drv-Backup</a></strong></td><td align="right">پشتیبان/بازیابی درایور گرافیک با PnPUtil</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Win-Drv-Backup">Win-Drv-Backup</a></strong></td><td align="right">پشتیبان/بازیابی درایورهای OEM با DISM و PnPUtil</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Win-User-Backup">Win-User-Backup</a></strong></td><td align="right">پشتیبان پوشه‌های کاربر با مسیر رجیستری و Robocopy</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Reset-DNS-Proxy">Reset-DNS-Proxy</a></strong></td><td align="right">بازنشانی DNS به DHCP، خاموش‌کردن پروکسی و پاک‌سازی کش</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Windows-No-Internet-Fix">Windows-No-Internet-Fix</a></strong></td><td align="right">رفع هشدارهای کاذب «بدون اینترنت» (NCSI)</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle">Win-Spotlight-Icon-Toggle</a></strong></td><td align="right">حذف آیکن اسپات‌لایت دسکتاپ بدون خاموش‌کردن پس‌زمینه‌ها</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Directory-Tree-Exporter">Directory-Tree-Exporter</a></strong></td><td align="right">گزارش درخت پوشهٔ بازگشتی با UTF-8</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Directory-SHA256-Tree-Exporter">Directory-SHA256-Tree-Exporter</a></strong></td><td align="right">درخت پوشه با فراداده و هش SHA-256</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Media-Extension-Standardizer">Media-Extension-Standardizer</a></strong></td><td align="right">یکدست‌سازی ۵۰+ قالب تصویر به jpg و ۴۰+ ویدیو به mp4</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Matrix-Console-Simulator">Matrix-Console-Simulator</a></strong></td><td align="right">اسباب‌بازی کنسول هکری سبز در ۱۳ خط</td></tr>
+</tbody></table>
 
-### Auditing & Reporting
-| Repository | Stack | What It's For |
-| :--- | :---: | :--- |
-| **[Directory-SHA256-Tree-Exporter](https://github.com/Polaris-Void/Directory-SHA256-Tree-Exporter)** | `Batch` `PowerShell` | Forensic directory mapper combining a recursive visual tree, file metadata, and per-file **SHA-256 hashes** (`Get-FileHash`) into a UTF-8 audit log. |
-| **[Directory-Tree-Exporter](https://github.com/Polaris-Void/Directory-Tree-Exporter)** | `Batch` `PowerShell` | Exports clean recursive Unicode box-drawing directory trees with sizes, timestamps, and aggregate summary statistics in UTF-8 encoding. |
+### فلسفه
 
-### File, Media & Console
-| Repository | Stack | What It's For |
-| :--- | :---: | :--- |
-| **[Media-Extension-Standardizer](https://github.com/Polaris-Void/Media-Extension-Standardizer)** | `Batch` | Recursively standardizes **50+ image extensions → `.jpg`** and **40+ video extensions → `.mp4`** (rename only, collision-safe `Name (1).ext`). |
-| **[Unpack-Subfolders](https://github.com/Polaris-Void/Unpack-Subfolders)** | `Batch` | Recursively flattens nested subdirectories by moving all files into the parent folder safely with self-skip and collision protection. |
-| **[Matrix-Console-Simulator](https://github.com/Polaris-Void/Matrix-Console-Simulator)** | `Batch` | Lightweight 15-line retro green-on-black terminal loop (`color 0a` + `dir /s`) for nostalgia and Matrix-style console fun. |
+- **بومی اول** — `DISM` و `PnPUtil` و `Robocopy` و `attrib` و رجیستری و Web API خالص؛ فریم‌ورک فقط وقتی لیاقتش را داشته باشد
+- **آفلاین و قابل‌حمل** — اگر برای زنده‌ماندن سرور بخواهد، تمام نشده است
+- **حریم خصوصی از اساس ساخت** — بدون داده‌برداری، بدون حساب، رکوردها روی دستگاه شما می‌مانند
+- **دوزبانه فارسی / English** — رابط، مستندات و جست‌وجو، با راست‌چین بومی
 
-> 💡 **Want 11 of these native utilities bundled in a single GUI?** Grab the checksummed executable from **[Polaris-Kit-Pro Releases →](https://github.com/Polaris-Void/Polaris-Kit-Pro/releases)**
-
----
-
-## Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Windows%20Batch-4D4D4D?style=flat-square&labelColor=0d1117" alt="Windows Batch" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white&labelColor=0d1117" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=0d1117" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=0d1117" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&labelColor=0d1117" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Chrome%20MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Chrome MV3" />
-  <img src="https://img.shields.io/badge/Firefox%20MV3-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white&labelColor=0d1117" alt="Firefox MV3" />
-  <img src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white&labelColor=0d1117" alt="three.js" />
-  <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white&labelColor=0d1117" alt="GitHub Pages" />
-</p>
-
-| Layer | Tools, APIs & Internals |
-| :--- | :--- |
-| **Desktop & Packaging** | `CustomTkinter` · `Pillow` · `arabic-reshaper` · `python-bidi` · `PyInstaller (--onefile)` · Base64 payload staging |
-| **Windows Internals** | `DISM` · `PnPUtil` · `Robocopy` · `Windows Registry (HKCU / HKLM)` · `NlaSvc / NCSI` · `attrib` · `Get-FileHash` · `Get-WindowsDriver` |
-| **Browser & Web APIs** | `Manifest V3` · `Canvas 2D` · `WebCrypto` · `WebAudio` · `MutationObserver` · `IntersectionObserver` · `Shadow DOM` · `chrome.storage.sync` · `localStorage VFS` |
-| **Typography & i18n** | 15 bundled **SIL OFL** Persian font families (`.woff2`) · `Vazirmatn` · `unicode-bidi: plaintext` · RTL/LTR bilingual UX · 8-language i18n (`CyberDeck`) |
-
----
-
-## GitHub Overview
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Polaris-Void&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&text_color=c9d1d4&include_all_commits=true" alt="Polaris-Void GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Polaris-Void&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d4" alt="Polaris-Void Top Languages" />
-</div>
-
-<p align="center">
-  <sub>
-    <strong>20 original repositories</strong> · <strong>0 forks</strong> · <strong>5 checksummed v5 releases</strong> · <strong>3 live GitHub Pages apps</strong> · <strong>19 repos</strong> with bilingual <code>EN / FA</code> docs, <code>Apache-2.0</code> &amp; <code>SECURITY.md</code>
-  </sub>
-</p>
-
----
-
-<div align="center">
-  <sub>
-    Please review each repository's <code>README.md</code>, <code>SECURITY.md</code>, and license before running system utilities.<br/>
-    <a href="https://github.com/Polaris-Void?tab=repositories">All 21 Repositories</a> ·
-    <a href="https://github.com/Polaris-Void/Polaris-Kit-Pro">Polaris-Kit-Pro</a> ·
-    <a href="https://github.com/Polaris-Void/Rastyar">Rastyar</a> ·
-    <a href="https://github.com/Polaris-Void/Polaris-Void">Profile Source</a>
-  </sub>
 </div>
