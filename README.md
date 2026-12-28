@@ -16,7 +16,7 @@ everywhere, by design.
 
 **25 projects · 9 live demos · 14 Windows utilities · EN ⇄ فارسی**
 
-[Flagship projects](#flagship-projects) · [Knowledge tools](#knowledge-tools) ·
+[**▶ Portfolio page**](https://polaris-void.github.io/Polaris-Void/) · [Flagship projects](#flagship-projects) · [Knowledge tools](#knowledge-tools) ·
 [Browser & desktop](#browser--desktop) · [Windows utilities](#windows-utilities) ·
 [Philosophy](#philosophy) · [**نسخهٔ فارسی**](README.FA.md)
 
