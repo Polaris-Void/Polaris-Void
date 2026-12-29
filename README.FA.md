@@ -11,14 +11,14 @@
 داده‌برداری در همه‌جا، از اساس طراحی.
 
 [![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](README.md)
-[![آفلاین](https://img.shields.io/badge/offline-100%25-0b7d72)](#پروژههای-پرچمدار)
+[![آفلاین](https://img.shields.io/badge/offline-100%25-0b7d72)](#پروژه‌های-پرچم‌دار)
 [![بدون داده‌برداری](https://img.shields.io/badge/telemetry-none-0b7d72)](#فلسفه)
 [![بدون وابستگی](https://img.shields.io/badge/dependencies-0-2ea44f)](#فلسفه)
 [![مجوز](https://img.shields.io/badge/license-Apache--2.0-blue)](#فلسفه)
 
 **۲۵ پروژه · ۹ نسخهٔ زنده · ۱۴ ابزار ویندوز · فارسی ⇄ EN**
 
-[**▶ صفحهٔ نمونه‌کارها**](https://polaris-void.github.io/Polaris-Void/) · [پروژه‌های پرچم‌دار](#پروژههای-پرچمدار) · [ابزارهای دانشی](#ابزارهای-دانشی) ·
+[**▶ صفحهٔ نمونه‌کارها**](https://polaris-void.github.io/Polaris-Void/) · [پروژه‌های پرچم‌دار](#پروژه‌های-پرچم‌دار) · [ابزارهای دانشی](#ابزارهای-دانشی) ·
 [مرورگر و دسکتاپ](#مرورگر-و-دسکتاپ) · [ابزارهای ویندوز](#ابزارهای-ویندوز) ·
 [فلسفه](#فلسفه) · [**English version**](README.md)
 
@@ -40,7 +40,7 @@
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Rubik">مکعب روبیک</a></strong> · Polaris-Rubik</td><td align="right">مکعب روبیک سه‌بعدی کامل ۲×۲ تا ۷×۷ با تایمر صادقانه، رکورد هر اندازه و حل خودکار روان — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Rubik/">▶ نسخهٔ زنده</a></td></tr>
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/BaziGah">بازی‌گاه</a></strong> · BaziGah</td><td align="right">۲۷ بازی و آزمایشگاه تعاملی ریاضی — هندسه، جبر، فراکتال — در یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/BaziGah/">▶ نسخهٔ زنده</a></td></tr>
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Morchestan">مورچستان</a></strong> · Morchestan</td><td align="right">بازی جنگ کلونی مورچه‌ها: رد فرومون، کاست‌ها، گونه‌ها، پرورش و جنگ ۲ تا ۴ کلونی — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Morchestan/">▶ نسخهٔ زنده</a></td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Umbra-Ascendant">سایهٔ صعودی</a></strong> · Umbra-Ascendant</td><td align="right">اودیسهٔ سینمایی سیاه‌چاله: ژئودزیک شوارتزشیلد با رهگیری پرتو زنده روی GPU، منظومهٔ شمسی برای بلعیدن و سندباکس فیزیک</td><td align="right"><a href="https://polaris-void.github.io/Umbra-Ascendant/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Umbra-Ascendant">اوجِ سایه</a></strong> · Umbra-Ascendant</td><td align="right">اودیسهٔ سینمایی سیاه‌چاله: ژئودزیک شوارتزشیلد با رهگیری پرتو زنده روی GPU، منظومهٔ شمسی برای بلعیدن و سندباکس فیزیک</td><td align="right"><a href="https://polaris-void.github.io/Umbra-Ascendant/">▶ نسخهٔ زنده</a></td></tr>
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/CyberDeck">سایبردک</a></strong> · CyberDeck</td><td align="right">شبیه‌ساز دسکتاپ هکری تک‌فایلی: ۸ برنامه، هوش جنگی هر کشور، چسبیدن پنجره‌ها و ۸ زبان</td><td align="right"><a href="https://polaris-void.github.io/CyberDeck/">▶ نسخهٔ زنده</a></td></tr>
 </tbody></table>
 
