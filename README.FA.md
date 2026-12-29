@@ -63,7 +63,7 @@
 <table dir="rtl" width="100%">
 <thead><tr><th align="right">پروژه</th><th align="right">چیست</th><th align="right">دریافت</th></tr></thead>
 <tbody>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Rastyar">راستیار</a></strong> · Rastyar</td><td align="right">افزونهٔ کروم و فایرفاکس برای راست‌چین‌کردن متن فارسی بندبه‌بند در همهٔ سایت‌ها؛ ۱۵ فونت آفلاین فارسی و بدون داده‌برداری</td><td align="right"><a href="https://github.com/Polaris-Void/Rastyar/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Rastyar">راستیار</a></strong> · Rastyar</td><td align="right">افزونهٔ کروم و فایرفاکس برای درست‌کردن جهت متن فارسی بندبه‌بند در همهٔ سایت‌ها؛ فونت‌های آفلاین فارسی و بدون داده‌برداری</td><td align="right"><a href="https://github.com/Polaris-Void/Rastyar/releases">ریلیزها</a></td></tr>
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Kit-Pro">کیت پرو</a></strong> · Polaris-Kit-Pro</td><td align="right">مرکز یکپارچهٔ مدیریت ویندوز در یک فایل اجرایی با رابط مدرن برای ابزارهای بومی زیر — سیستم، پشتیبان، شبکه و ممیزی</td><td align="right"><a href="https://github.com/Polaris-Void/Polaris-Kit-Pro/releases">ریلیزها</a></td></tr>
 </tbody></table>
 
@@ -74,22 +74,22 @@
 می‌شود، به فارسی و انگلیسی.
 
 <table dir="rtl" width="100%">
-<thead><tr><th align="right">ابزار</th><th align="right">چه کار می‌کند</th></tr></thead>
+<thead><tr><th align="right">ابزار</th><th align="right">چه کار می‌کند</th><th align="right">دانلود</th></tr></thead>
 <tbody>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/System-Hide">System-Hide</a></strong></td><td align="right">مخفی/آشکارکردن فایل با ویژگی System+Hidden، منو و کشیدن‌ورهاکردن</td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Explorer-Settings-Tweaker">Explorer-Settings-Tweaker</a></strong></td><td align="right">تنظیمات حرفه‌ای اکسپلورر برای حریم خصوصی و سرعت، با تنظیمات بومی رجیستری</td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/USB-Immunizer-Customizer">USB-Immunizer-Customizer</a></strong></td><td align="right">ایمن‌سازی فلش در برابر پوشه‌های اضافی خودکار؛ آیکن و برچسب سفارشی</td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Unpack-Subfolders">Unpack-Subfolders</a></strong></td><td align="right">تخت‌کردن درخت پوشه در پوشهٔ والد، امن در برابر برخورد نام</td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Win-Display-Drv-Backup">Win-Display-Drv-Backup</a></strong></td><td align="right">پشتیبان/بازیابی درایورهای گرافیک شخص ثالث با PnPUtil</td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Win-Drv-Backup">Win-Drv-Backup</a></strong></td><td align="right">پشتیبان/بازیابی درایورهای OEM به‌صورت بومی با DISM و PnPUtil</td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Win-User-Backup">Win-User-Backup</a></strong></td><td align="right">پشتیبان پوشه‌های کاربر با مسیر رجیستری و Robocopy</td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Reset-DNS-Proxy">Reset-DNS-Proxy</a></strong></td><td align="right">بازنشانی DNS به حالت خودکار (DHCP)، خاموش‌کردن پروکسی و پاک‌سازی کش</td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Windows-No-Internet-Fix">Windows-No-Internet-Fix</a></strong></td><td align="right">رفع هشدارهای کاذب «بدون اینترنت» با مدیریت NCSI</td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle">Win-Spotlight-Icon-Toggle</a></strong></td><td align="right">حذف آیکن اسپات‌لایت دسکتاپ بدون خاموش‌کردن پس‌زمینه‌ها</td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Directory-Tree-Exporter">Directory-Tree-Exporter</a></strong></td><td align="right">گزارش درخت پوشهٔ بازگشتی با UTF-8</td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Directory-SHA256-Tree-Exporter">Directory-SHA256-Tree-Exporter</a></strong></td><td align="right">درخت پوشه با فراداده و هش SHA-256، با دقت بالا</td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Media-Extension-Standardizer">Media-Extension-Standardizer</a></strong></td><td align="right">یکدست‌سازی پسوند ۵۰+ قالب تصویر به jpg و ۴۰+ ویدیو به mp4، بازگشتی و امن در برابر برخورد نام</td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Matrix-Console-Simulator">Matrix-Console-Simulator</a></strong></td><td align="right">اسباب‌بازی کنسول هکری سبز کلاسیک در چند خط بچ</td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/System-Hide">System-Hide</a></strong></td><td align="right">مخفی/آشکارکردن فایل با ویژگی System+Hidden، منو و کشیدن‌ورهاکردن</td><td align="right"><a href="https://github.com/Polaris-Void/System-Hide/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Explorer-Settings-Tweaker">Explorer-Settings-Tweaker</a></strong></td><td align="right">تنظیمات حرفه‌ای اکسپلورر برای حریم خصوصی و سرعت، با تنظیمات بومی رجیستری</td><td align="right"><a href="https://github.com/Polaris-Void/Explorer-Settings-Tweaker/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/USB-Immunizer-Customizer">USB-Immunizer-Customizer</a></strong></td><td align="right">ایمن‌سازی فلش در برابر پوشه‌های اضافی خودکار؛ آیکن و برچسب سفارشی</td><td align="right"><a href="https://github.com/Polaris-Void/USB-Immunizer-Customizer/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Unpack-Subfolders">Unpack-Subfolders</a></strong></td><td align="right">تخت‌کردن درخت پوشه در پوشهٔ والد، امن در برابر برخورد نام</td><td align="right"><a href="https://github.com/Polaris-Void/Unpack-Subfolders/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Win-Display-Drv-Backup">Win-Display-Drv-Backup</a></strong></td><td align="right">پشتیبان/بازیابی درایورهای گرافیک شخص ثالث با PnPUtil</td><td align="right"><a href="https://github.com/Polaris-Void/Win-Display-Drv-Backup/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Win-Drv-Backup">Win-Drv-Backup</a></strong></td><td align="right">پشتیبان/بازیابی درایورهای OEM به‌صورت بومی با DISM و PnPUtil</td><td align="right"><a href="https://github.com/Polaris-Void/Win-Drv-Backup/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Win-User-Backup">Win-User-Backup</a></strong></td><td align="right">پشتیبان پوشه‌های کاربر با مسیر رجیستری و Robocopy</td><td align="right"><a href="https://github.com/Polaris-Void/Win-User-Backup/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Reset-DNS-Proxy">Reset-DNS-Proxy</a></strong></td><td align="right">بازنشانی DNS به حالت خودکار (DHCP)، خاموش‌کردن پروکسی و پاک‌سازی کش</td><td align="right"><a href="https://github.com/Polaris-Void/Reset-DNS-Proxy/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Windows-No-Internet-Fix">Windows-No-Internet-Fix</a></strong></td><td align="right">رفع هشدارهای کاذب «بدون اینترنت» با مدیریت NCSI</td><td align="right"><a href="https://github.com/Polaris-Void/Windows-No-Internet-Fix/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle">Win-Spotlight-Icon-Toggle</a></strong></td><td align="right">حذف آیکن اسپات‌لایت دسکتاپ بدون خاموش‌کردن پس‌زمینه‌ها</td><td align="right"><a href="https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Directory-Tree-Exporter">Directory-Tree-Exporter</a></strong></td><td align="right">گزارش درخت پوشهٔ بازگشتی با UTF-8</td><td align="right"><a href="https://github.com/Polaris-Void/Directory-Tree-Exporter/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Directory-SHA256-Tree-Exporter">Directory-SHA256-Tree-Exporter</a></strong></td><td align="right">درخت پوشه با فراداده و هش SHA-256، با دقت بالا</td><td align="right"><a href="https://github.com/Polaris-Void/Directory-SHA256-Tree-Exporter/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Media-Extension-Standardizer">Media-Extension-Standardizer</a></strong></td><td align="right">یکدست‌سازی پسوند ۵۰+ قالب تصویر به jpg و ۴۰+ ویدیو به mp4، بازگشتی و امن در برابر برخورد نام</td><td align="right"><a href="https://github.com/Polaris-Void/Media-Extension-Standardizer/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Matrix-Console-Simulator">Matrix-Console-Simulator</a></strong></td><td align="right">اسباب‌بازی کنسول هکری سبز کلاسیک در چند خط بچ</td><td align="right"><a href="https://github.com/Polaris-Void/Matrix-Console-Simulator/releases">ریلیزها</a></td></tr>
 </tbody></table>
 
 ## فلسفه
