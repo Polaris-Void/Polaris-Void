@@ -16,7 +16,7 @@
 [![بدون وابستگی](https://img.shields.io/badge/dependencies-0-2ea44f)](#فلسفه)
 [![مجوز](https://img.shields.io/badge/license-Apache--2.0-blue)](#فلسفه)
 
-**۲۵ پروژه · ۹ نسخهٔ زنده · ۱۴ ابزار ویندوز · فارسی ⇄ EN**
+**26 پروژه · 10 نسخهٔ زنده · 14 ابزار ویندوز · فارسی ⇄ EN**
 
 [**▶ صفحهٔ نمونه‌کارها**](https://polaris-void.github.io/Polaris-Void/) · [پروژه‌های پرچم‌دار](#پروژه‌های-پرچم‌دار) · [ابزارهای دانشی](#ابزارهای-دانشی) ·
 [مرورگر و دسکتاپ](#مرورگر-و-دسکتاپ) · [ابزارهای ویندوز](#ابزارهای-ویندوز) ·
@@ -35,13 +35,14 @@
 <table dir="rtl" width="100%">
 <thead><tr><th align="right">پروژه</th><th align="right">چیست</th><th align="right">اجرا / دریافت</th></tr></thead>
 <tbody>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Chess">شطرنج</a></strong> · Polaris-Chess</td><td align="right">شطرنج سه‌بعدی کامل با موتور اختصاصی آلفا-بتا، کتاب گشایش ۱۵ خطی، ۳ ست مهره، ۴ تم صفحه و ۷ کنترل زمانی — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Chess/">▶ نسخهٔ زنده</a></td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Mench">منچ سه‌بعدی</a></strong> · Polaris-Mench</td><td align="right">منچ سه‌بعدی کامل: ۸ حالت بازی، سطح‌های هوش مصنوعی، بازی تیمی و ذخیرهٔ خودکار — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Mench/">▶ نسخهٔ زنده</a></td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Rubik">مکعب روبیک</a></strong> · Polaris-Rubik</td><td align="right">مکعب روبیک سه‌بعدی کامل ۲×۲ تا ۷×۷ با تایمر صادقانه، رکورد هر اندازه و حل خودکار روان — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Rubik/">▶ نسخهٔ زنده</a></td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/BaziGah">بازی‌گاه</a></strong> · BaziGah</td><td align="right">۲۷ بازی و آزمایشگاه تعاملی ریاضی — هندسه، جبر، فراکتال — در یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/BaziGah/">▶ نسخهٔ زنده</a></td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Morchestan">مورچستان</a></strong> · Morchestan</td><td align="right">بازی جنگ کلونی مورچه‌ها: رد فرومون، کاست‌ها، گونه‌ها، پرورش و جنگ ۲ تا ۴ کلونی — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Morchestan/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Chess">شطرنج</a></strong> · Polaris-Chess</td><td align="right">شطرنج سه‌بعدی کامل با موتور اختصاصی آلفا-بتا، کتاب گشایش 15 خطی، 3 ست مهره، 4 تم صفحه و 7 کنترل زمانی — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Chess/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Mench">منچ</a></strong> · Polaris-Mench</td><td align="right">منچ سه‌بعدی کامل: 8 حالت بازی، سطح‌های هوش مصنوعی، بازی تیمی و ذخیرهٔ خودکار — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Mench/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Marpelle">مارپله</a></strong> · Polaris-Marpelle</td><td align="right">مارپلهٔ سه‌بعدی کامل: 9 مار زنده با نیش واقعی، برد فقط با 100 دقیق، دوربین آزاد و پیش‌فرض شما در برابر 3 ربات — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Marpelle/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Rubik">مکعب روبیک</a></strong> · Polaris-Rubik</td><td align="right">مکعب روبیک سه‌بعدی کامل 2×2 تا 7×7 با تایمر صادقانه، رکورد هر اندازه و حل خودکار روان — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Rubik/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/BaziGah">بازی‌گاه</a></strong> · BaziGah</td><td align="right">27 بازی و آزمایشگاه تعاملی ریاضی — هندسه، جبر، فراکتال — در یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/BaziGah/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Morchestan">مورچستان</a></strong> · Morchestan</td><td align="right">بازی جنگ کلونی مورچه‌ها: رد فرومون، کاست‌ها، گونه‌ها، پرورش و جنگ 2 تا 4 کلونی — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Morchestan/">▶ نسخهٔ زنده</a></td></tr>
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Umbra-Ascendant">اوجِ سایه</a></strong> · Umbra-Ascendant</td><td align="right">اودیسهٔ سینمایی سیاه‌چاله: ژئودزیک شوارتزشیلد با رهگیری پرتو زنده روی GPU، منظومهٔ شمسی برای بلعیدن و سندباکس فیزیک</td><td align="right"><a href="https://polaris-void.github.io/Umbra-Ascendant/">▶ نسخهٔ زنده</a></td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/CyberDeck">سایبردک</a></strong> · CyberDeck</td><td align="right">شبیه‌ساز دسکتاپ هکری تک‌فایلی: ۸ برنامه، هوش جنگی هر کشور، چسبیدن پنجره‌ها و ۸ زبان</td><td align="right"><a href="https://polaris-void.github.io/CyberDeck/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/CyberDeck">سایبردک</a></strong> · CyberDeck</td><td align="right">شبیه‌ساز دسکتاپ هکری تک‌فایلی: 8 برنامه، هوش جنگی هر کشور، چسبیدن پنجره‌ها و 8 زبان</td><td align="right"><a href="https://polaris-void.github.io/CyberDeck/">▶ نسخهٔ زنده</a></td></tr>
 </tbody></table>
 
 ## ابزارهای دانشی
@@ -51,8 +52,8 @@
 <table dir="rtl" width="100%">
 <thead><tr><th align="right">پروژه</th><th align="right">چیست</th><th align="right">باز کردن / دریافت</th></tr></thead>
 <tbody>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Periodic-Table">جدول تناوبی</a></strong> · Periodic-Table</td><td align="right">هر ۱۱۸ عنصر با جرم اتمی IUPAC، مدل بور تعاملی، جست‌وجوی فازی دوزبانه و شبیه‌ساز فاز ۰ تا ۶۰۰۰ کلوین — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Periodic-Table/">▶ نسخهٔ زنده</a></td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/JahanNama">جهان‌نما</a></strong> · JahanNama</td><td align="right">کرهٔ تعاملی آفلاین: ۲۴۲ کشور، ۳۱ استان ایران، مرز زندهٔ روز و شب و رابط دوزبانه — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/JahanNama/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Periodic-Table">جدول تناوبی</a></strong> · Periodic-Table</td><td align="right">هر 118 عنصر با جرم اتمی IUPAC، مدل بور تعاملی، جست‌وجوی فازی دوزبانه و شبیه‌ساز فاز 0 تا 6000 کلوین — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Periodic-Table/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/JahanNama">جهان‌نما</a></strong> · JahanNama</td><td align="right">کرهٔ تعاملی آفلاین: 242 کشور، 31 استان ایران، مرز زندهٔ روز و شب و رابط دوزبانه — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/JahanNama/">▶ نسخهٔ زنده</a></td></tr>
 </tbody></table>
 
 ## مرورگر و دسکتاپ
@@ -88,7 +89,7 @@
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle">Win-Spotlight-Icon-Toggle</a></strong></td><td align="right">حذف آیکن اسپات‌لایت دسکتاپ بدون خاموش‌کردن پس‌زمینه‌ها</td><td align="right"><a href="https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle/releases">ریلیزها</a></td></tr>
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Directory-Tree-Exporter">Directory-Tree-Exporter</a></strong></td><td align="right">گزارش درخت پوشهٔ بازگشتی با UTF-8</td><td align="right"><a href="https://github.com/Polaris-Void/Directory-Tree-Exporter/releases">ریلیزها</a></td></tr>
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Directory-SHA256-Tree-Exporter">Directory-SHA256-Tree-Exporter</a></strong></td><td align="right">درخت پوشه با فراداده و هش SHA-256، با دقت بالا</td><td align="right"><a href="https://github.com/Polaris-Void/Directory-SHA256-Tree-Exporter/releases">ریلیزها</a></td></tr>
-<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Media-Extension-Standardizer">Media-Extension-Standardizer</a></strong></td><td align="right">یکدست‌سازی پسوند ۵۰+ قالب تصویر به jpg و ۴۰+ ویدیو به mp4، بازگشتی و امن در برابر برخورد نام</td><td align="right"><a href="https://github.com/Polaris-Void/Media-Extension-Standardizer/releases">ریلیزها</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Media-Extension-Standardizer">Media-Extension-Standardizer</a></strong></td><td align="right">یکدست‌سازی پسوند 86 قالب تصویر به jpg و 44 ویدیو به mp4، بازگشتی و امن در برابر برخورد نام</td><td align="right"><a href="https://github.com/Polaris-Void/Media-Extension-Standardizer/releases">ریلیزها</a></td></tr>
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Matrix-Console-Simulator">Matrix-Console-Simulator</a></strong></td><td align="right">اسباب‌بازی کنسول هکری سبز کلاسیک در چند خط بچ</td><td align="right"><a href="https://github.com/Polaris-Void/Matrix-Console-Simulator/releases">ریلیزها</a></td></tr>
 </tbody></table>
 
