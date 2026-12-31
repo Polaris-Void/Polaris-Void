@@ -14,7 +14,7 @@ everywhere, by design.
 [![dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](#philosophy)
 [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](#philosophy)
 
-**26 projects · 10 live demos · 14 Windows utilities · EN ⇄ فارسی**
+**27 projects · 11 live demos · 14 Windows utilities · EN ⇄ فارسی**
 
 [**▶ Portfolio page**](https://polaris-void.github.io/Polaris-Void/) · [Flagship projects](#flagship-projects) · [Knowledge tools](#knowledge-tools) ·
 [Browser & desktop](#browser--desktop) · [Windows utilities](#windows-utilities) ·
@@ -36,6 +36,7 @@ English ⇄ فارسی and night ⇄ day are first-class in every one.
 <tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Polaris-Chess">Polaris-Chess</a></strong> · شطرنج</td><td align="left">Complete 3D chess with its own alpha-beta engine, 15-line opening book, 3 piece sets, 4 board themes, 7 time controls — one offline file</td><td align="left"><a href="https://polaris-void.github.io/Polaris-Chess/">▶ Live</a></td></tr>
 <tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Polaris-Mench">Polaris-Mench</a></strong> · منچ</td><td align="left">Complete 3D Ludo: 8 match modes, AI levels, team play, autosave — one offline file</td><td align="left"><a href="https://polaris-void.github.io/Polaris-Mench/">▶ Live</a></td></tr>
 <tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Polaris-Marpelle">Polaris-Marpelle</a></strong> · مارپله</td><td align="left">Complete 3D Snakes &amp; Ladders: 9 live snakes with real bites, exact-100 finish, free camera, you vs 3 bots by default — one offline file</td><td align="left"><a href="https://polaris-void.github.io/Polaris-Marpelle/">▶ Live</a></td></tr>
+<tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Polaris-Doz">Polaris-Doz</a></strong> · دوز</td><td align="left">Complete 3D Nine Men's Morris: 24-point board, mills and captures, free camera, you vs 3 bots by default — one offline file</td><td align="left"><a href="https://polaris-void.github.io/Polaris-Doz/">▶ Live</a></td></tr>
 <tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Polaris-Rubik">Polaris-Rubik</a></strong> · مکعب روبیک</td><td align="left">Full 3D Rubik's Cube 2×2…7×7 with honest timer, per-size records and fluid auto-solve — one offline file</td><td align="left"><a href="https://polaris-void.github.io/Polaris-Rubik/">▶ Live</a></td></tr>
 <tr><td align="left"><strong><a href="https://github.com/Polaris-Void/BaziGah">BaziGah</a></strong> · بازی‌گاه</td><td align="left">27 bilingual math games & interactive labs — geometry, algebra, fractals — in one offline HTML file</td><td align="left"><a href="https://polaris-void.github.io/BaziGah/">▶ Live</a></td></tr>
 <tr><td align="left"><strong><a href="https://github.com/Polaris-Void/Morchestan">Morchestan</a></strong> · مورچستان</td><td align="left">Ant-colony war game: pheromone trails, castes, species, breeding, 2–4 colony wars — one offline file</td><td align="left"><a href="https://polaris-void.github.io/Morchestan/">▶ Live</a></td></tr>

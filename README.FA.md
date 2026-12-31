@@ -16,7 +16,7 @@
 [![بدون وابستگی](https://img.shields.io/badge/dependencies-0-2ea44f)](#فلسفه)
 [![مجوز](https://img.shields.io/badge/license-Apache--2.0-blue)](#فلسفه)
 
-**26 پروژه · 10 نسخهٔ زنده · 14 ابزار ویندوز · فارسی ⇄ EN**
+**27 پروژه · 11 نسخهٔ زنده · 14 ابزار ویندوز · فارسی ⇄ EN**
 
 [**▶ صفحهٔ نمونه‌کارها**](https://polaris-void.github.io/Polaris-Void/) · [پروژه‌های پرچم‌دار](#پروژه‌های-پرچم‌دار) · [ابزارهای دانشی](#ابزارهای-دانشی) ·
 [مرورگر و دسکتاپ](#مرورگر-و-دسکتاپ) · [ابزارهای ویندوز](#ابزارهای-ویندوز) ·
@@ -38,6 +38,7 @@
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Chess">شطرنج</a></strong> · Polaris-Chess</td><td align="right">شطرنج سه‌بعدی کامل با موتور اختصاصی آلفا-بتا، کتاب گشایش 15 خطی، 3 ست مهره، 4 تم صفحه و 7 کنترل زمانی — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Chess/">▶ نسخهٔ زنده</a></td></tr>
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Mench">منچ</a></strong> · Polaris-Mench</td><td align="right">منچ سه‌بعدی کامل: 8 حالت بازی، سطح‌های هوش مصنوعی، بازی تیمی و ذخیرهٔ خودکار — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Mench/">▶ نسخهٔ زنده</a></td></tr>
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Marpelle">مارپله</a></strong> · Polaris-Marpelle</td><td align="right">مارپلهٔ سه‌بعدی کامل: 9 مار زنده با نیش واقعی، برد فقط با 100 دقیق، دوربین آزاد و پیش‌فرض شما در برابر 3 ربات — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Marpelle/">▶ نسخهٔ زنده</a></td></tr>
+<tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Doz">دوز</a></strong> · Polaris-Doz</td><td align="right">دوز نه‌مهره‌ای سه‌بعدی کامل: صفحهٔ 24 نقطه‌ای، دوز و گرفتن مهره، دوربین آزاد و پیش‌فرض شما در برابر 3 ربات — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Doz/">▶ نسخهٔ زنده</a></td></tr>
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Polaris-Rubik">مکعب روبیک</a></strong> · Polaris-Rubik</td><td align="right">مکعب روبیک سه‌بعدی کامل 2×2 تا 7×7 با تایمر صادقانه، رکورد هر اندازه و حل خودکار روان — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Polaris-Rubik/">▶ نسخهٔ زنده</a></td></tr>
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/BaziGah">بازی‌گاه</a></strong> · BaziGah</td><td align="right">27 بازی و آزمایشگاه تعاملی ریاضی — هندسه، جبر، فراکتال — در یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/BaziGah/">▶ نسخهٔ زنده</a></td></tr>
 <tr><td align="right"><strong><a href="https://github.com/Polaris-Void/Morchestan">مورچستان</a></strong> · Morchestan</td><td align="right">بازی جنگ کلونی مورچه‌ها: رد فرومون، کاست‌ها، گونه‌ها، پرورش و جنگ 2 تا 4 کلونی — یک فایل آفلاین</td><td align="right"><a href="https://polaris-void.github.io/Morchestan/">▶ نسخهٔ زنده</a></td></tr>
