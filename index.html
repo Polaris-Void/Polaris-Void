@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'">
 <title>Polaris-Void — Profile & Portfolio</title>
 <script>try{var h=location.hash.match(/lang=(fa|en)/),s=localStorage.getItem('polaris.lang'),l=h?h[1]:(s==='fa'||s==='en'?s:'en');document.documentElement.lang=l;document.documentElement.dir=l==='fa'?'rtl':'ltr';}catch(e){if(location.hash.includes('lang=fa')){document.documentElement.lang='fa';document.documentElement.dir='rtl';}}</script>
@@ -61,7 +61,7 @@ h2 .dot{width:15px;height:15px;border:3px solid #000;border-radius:5px;backgroun
 .search:focus{border-color:var(--red)}
 .fchip{border:3px solid #000;border-radius:999px;padding:7px 18px;font-weight:800;background:var(--panel2);box-shadow:3px 3px 0 #000;cursor:pointer;color:var(--text);font-family:inherit}
 .fchip.on{background:var(--red);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(335px,1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(335px,100%),1fr));gap:20px}
 .card{border:3px solid #000;border-radius:26px;background:var(--panel);box-shadow:6px 6px 0 #000;overflow:hidden;display:flex;flex-direction:column;transition:transform .16s,box-shadow .16s;opacity:0;transform:translateY(18px)}
 .card.in{opacity:1;transform:none;transition:opacity .5s,transform .5s,box-shadow .16s}
 .card:hover{transform:translate(-2px,-3px);box-shadow:9px 9px 0 #000}
@@ -82,13 +82,13 @@ h2 .dot{width:15px;height:15px;border:3px solid #000;border-radius:5px;backgroun
 .chip{border:2.5px solid #000;border-radius:999px;padding:4px 16px;font-weight:800;font-size:.9rem;background:var(--panel2);box-shadow:2.5px 2.5px 0 #000}
 .chip.live{background:linear-gradient(135deg,var(--red),#b81f30);color:#fff}
 .chip:hover{filter:brightness(1.15)}
-.utils{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:15px}
+.utils{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(262px,100%),1fr));gap:15px}
 .util{border:3px solid #000;border-radius:19px;background:var(--panel);box-shadow:4px 4px 0 #000;padding:17px 19px;transition:transform .14s,box-shadow .14s}
 .util:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #000}
 .util b{font-size:1rem;display:flex;align-items:center;gap:9px}
 .util b::before{content:"";width:10px;height:10px;border:2.5px solid #000;border-radius:3.5px;background:var(--gold);flex:none;transform:rotate(45deg)}
 .util p{color:var(--muted);font-size:.93rem;margin-top:5px}
-.philo{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:17px}
+.philo{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(248px,100%),1fr));gap:17px}
 .philo .card{padding:23px}
 .philo h3{font-size:1.18rem}
 .philo .card:nth-child(1) h3{color:var(--red2)} .philo .card:nth-child(2) h3{color:var(--gold)} .philo .card:nth-child(3) h3{color:var(--teal)} .philo .card:nth-child(4) h3{color:var(--pink)} .philo .card:nth-child(5) h3{color:#fff}
@@ -102,6 +102,14 @@ footer .btn{display:inline-block;margin:4px}
 .noscript a{color:var(--gold);text-decoration:underline}
 .empty{display:none;text-align:center;color:var(--muted);padding:44px 0;font-size:1.1rem;font-weight:700}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
+
+/* universal: safe-area, tap highlight, touch-sized controls */
+html{-webkit-tap-highlight-color:transparent}
+.wrap{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right));padding-bottom:max(80px,env(safe-area-inset-bottom))}
+@media(pointer:coarse){
+  .btn,.fchip,.chip{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+}
+
 </style>
 </head>
 <body>
