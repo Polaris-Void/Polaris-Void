@@ -28,7 +28,7 @@ everywhere, by design.
 
 Complete games and experiences, each in **one HTML file**: no build, no server,
 no account — open the live demo, or download the file and keep it forever.
-English ⇄ فارسی and night ⇄ day are first-class in every one.
+English ⇄ فارسی and night ⇄ day are first-class in every one. The four board games — Chess, Mench, Marpelle and Doz — share one polished 3D environment of sky, trees and a green-felt walnut table.
 
 <table width="100%">
 <thead><tr><th align="left">Project</th><th align="left">What it is</th><th align="left">Play / get it</th></tr></thead>
